@@ -5,7 +5,7 @@ It fulfills all infrastructure and DevOps requirements outlined in the assignmen
 
 ---
 
-## 🏗️ Architecture Overview
+##  Architecture Overview
 
 This solution uses the following GCP services:
 
@@ -31,7 +31,7 @@ User → /analyze (Flask API)
 
 ---
 
-## 🧠 Design Decisions
+##  Design Decisions
 
 - **Why GKE?**
   Chosen over Cloud Run for fine-grained control, autoscaling, and Kubernetes-native health checks.
@@ -48,15 +48,15 @@ User → /analyze (Flask API)
 
 ---
 
-## 🚀 Setup & Deployment Instructions
+##  Setup & Deployment Instructions
 
-### 🔧 Prerequisites
+###  Prerequisites
 
 - GCP account with billing enabled
 - Terraform, Docker, gcloud CLI installed
 - GitHub repo linked to GCP
 
-### 🔐 Secrets Setup
+###  Secrets Setup
 
 In your GitHub repo settings:
 
@@ -67,7 +67,7 @@ GCP_SA_KEY     = your service account JSON
 
 ---
 
-## 📁 Project Structure
+##  Project Structure
 
 ```
 my-python-app/
@@ -88,7 +88,7 @@ my-python-app/
 
 ---
 
-## ⚙️ Configuration
+## Configuration
 
 Create `terraform/terraform.tfvars`:
 
@@ -109,7 +109,7 @@ Update `PROJECT_ID` in:
 
 ---
 
-## 📦 Deployment Steps
+## Deployment Steps
 
 ```sh
 # Authenticate with GCP
@@ -172,7 +172,7 @@ chmod +x deploy.sh
 
 ---
 
-## 🔍 Monitoring & Verification
+## Monitoring & Verification
 
 - App exposes `/health` endpoint for readiness checks.
 ![App healthy](image-4.png)
@@ -182,7 +182,7 @@ chmod +x deploy.sh
 
 ---
 
-## 📋 Useful Commands
+## Useful Commands
 
 ```sh
 kubectl get pods
@@ -193,7 +193,7 @@ kubectl rollout status deployment/my-python-app
 
 ---
 
-## ✅ Status
+## Status
 
 This repository fulfills:
 
