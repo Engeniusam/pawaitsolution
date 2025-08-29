@@ -1,0 +1,12 @@
+version: "3.8"
+services:
+  app:
+    build: .
+    ports:
+      - "8080:8080"
+    environment:
+      - ENVIRONMENT=development
+      - APP_VERSION=1.0.0
+    volumes:
+      - ./app:/app
+    command: python main.py

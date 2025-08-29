@@ -1,0 +1,13 @@
+# Ignore Terraform files
+terraform.tfstate
+terraform.tfvars
+variables.tf
+*.tfstate.lock.info
+
+# Ignore any local environment files
+.env
+.DS_Store
+
+# Ignore Git directory and others
+.git
+.gitignore
