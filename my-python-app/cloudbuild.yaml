@@ -1,5 +1,5 @@
 steps:
-  # Build the container image
+  # container image pushing
   - name: 'gcr.io/cloud-builders/docker'
     args: [
       'build',
@@ -8,14 +8,14 @@ steps:
       '.'
     ]
 
-  # Push the container image to Container Registry
+  # container image pushing to Container Registry
   - name: 'gcr.io/cloud-builders/docker'
     args: ['push', 'gcr.io/$PROJECT_ID/my-python-app:$COMMIT_SHA']
 
   - name: 'gcr.io/cloud-builders/docker'
     args: ['push', 'gcr.io/$PROJECT_ID/my-python-app:latest']
 
-  # Deploy to GKE
+  # GKE deployment
   - name: 'gcr.io/cloud-builders/gke-deploy'
     args:
     - run

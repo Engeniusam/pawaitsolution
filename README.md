@@ -15,6 +15,7 @@ This solution uses the following GCP services:
 - **IAM & Service Accounts** – Manages secure access
 - **Cloud Monitoring** – Tracks app health and performance
 
+```
 User → /analyze (Flask API)
         ↓
    Docker Container
@@ -26,13 +27,7 @@ User → /analyze (Flask API)
    Kubernetes Deployment (with probes, autoscaling)
         ↓
    Cloud Monitoring + IAM-secured access
-
-
----
-
-## 📊 Diagram
-
-![Architecture Diagram](https://i.imgur.com/4qJtD5e.png)
+```
 
 ---
 
